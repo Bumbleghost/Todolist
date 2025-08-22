@@ -1,0 +1,170 @@
+body {
+	background-color: #bbbbbb;
+	margin: 0;
+	font-family: Arial, sans-serif;
+	max-width: 80%;
+	display: block;
+	margin: 0 auto 0 auto;
+}
+.loginform {
+	text-align: center;
+}
+.logout-container {
+	position: fixed;
+	top: 9px;
+	right: 24px;
+}
+.to-do-list {
+	text-align: center;
+	margin-top: 100px;
+	color: white;
+}
+
+h1 {
+	font-size: 4rem;
+	margin-bottom: 20px;
+}
+
+button {
+	font-size: 1.7rem;
+	font-weight: bold;
+	padding: 10px 20px;
+	color: white;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+	transition: background-color 0.3s ease, transform 0.2s ease;
+	max-width: 310px;
+}
+
+
+
+.add-button {
+	background-color: #4caf50;
+}
+.add-button:hover {
+	background-color: #3b883f;
+	transform: scale(1.05);
+}
+
+.edit-button { 
+	background-color: #ffa500; /* Oranje voor de bewerkknop */
+}
+.edit-button:hover {
+	background-color: #cc8400;
+	transform: scale(1.05);
+}
+
+.delete-button {
+	background-color: #ff0000;
+}
+.delete-button:hover {
+	background-color: #a50000;
+	transform: scale(1.05);
+}
+
+.move-button {
+	background-color: #0172be;
+}
+.move-button:hover {
+	background-color: #00568f;
+	transform: scale(1.05);
+}
+
+.update-button {
+	background-color: #008080; /* Groen voor de update-knop */
+}
+.update-button:hover {
+	background-color: #006666;
+	transform: scale(1.05);
+}
+textarea {
+	max-width: 300px;
+	margin: 0 0 20px 0;
+}
+input[type='text'],
+input[type='password'],
+input[type='submit'] {
+	font-size: 1.6rem;
+	padding: 10px;
+	width: 300px;
+	border: 2px solid #ccc;
+	border-radius: 5px;
+	margin-bottom: 10px;
+}
+.taakinvoer {
+	width: 500px;
+	display: block;
+	margin: 33px auto 26px auto;
+}
+ol {
+	padding: 0;
+	list-style-type: none; /* Verwijder standaard opsommingstekens */
+}
+
+li {
+	font-size: 2rem;
+	font-weight: bold;
+	padding: 15px;
+	background-color: hsl(0, 0%, 97%);
+	margin-bottom: 10px;
+	border: 3px solid hsla(0, 0%, 0.75);
+	border-radius: 5px;
+	display: flex;
+	justify-content: space-between; /* Zorgt voor gelijke ruimte tussen tekst en knoppen */
+	align-items: center; /* Centreert de items verticaal */
+}
+
+.text {
+	flex-grow: 1; /* Laat de tekst ruimte innemen */
+	text-align: left; /* Zorgt ervoor dat de tekst links is uitgelijnd */
+	color: black;
+}
+
+.delete-button,
+.move-button,
+.edit-button {
+	padding: 8px 12px;
+	font-size: 1.4rem;
+	margin-left: 10px;
+}
+
+input[type='checkbox'] {
+	width: 20px; /* Breedte van de checkbox */
+	height: 20px; /* Hoogte van de checkbox */
+	cursor: pointer; /* Cursor verandert naar pointer bij hover */
+	margin-right: 10px; /* Ruimte tussen checkbox en taaktekst */
+}
+
+input[type='checkbox']:checked {
+	accent-color: #4caf50; /* Kleur van de checkbox wanneer deze is aangevinkt */
+}
+
+li {
+	font-size: 2rem;
+	font-weight: bold;
+	padding: 15px;
+	background-color: hsl(0, 0%, 97%);
+	margin-bottom: 10px;
+	border: 3px solid hsla(0, 0%, 0.75);
+	border-radius: 5px;
+	display: flex;
+	justify-content: space-between; /* Zorgt voor gelijke ruimte tussen tekst en knoppen */
+	align-items: center; /* Centreert de items verticaal */
+	text-decoration: none; /* Verwijder standaard tekstdecoratie */
+}
+
+li[style*='text-decoration: line-through'] {
+	color: gray; /* Kleur van de tekst voor voltooide taken */
+}
+
+.button-group {
+	display: flex; /* Zorgt ervoor dat de knoppen en het notitie-invoerveld naast elkaar staan */
+	gap: 10px; /* Ruimte tussen de knoppen en het invoerveld */
+}
+
+.notes {
+	margin-top: 5px;
+	font-size: 1.4rem;
+	color: gray; /* Of een andere kleur naar keuze */
+}

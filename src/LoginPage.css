@@ -1,0 +1,76 @@
+/* LoginPage.css */
+
+.login-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh; /* Volledige hoogte van het scherm */
+    background-color: #f0f2f5; /* Lichte achtergrondkleur */
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #333; /* Donkere tekstkleur */
+    text-align: center; /* Centraal uitlijnen */
+}
+
+form {
+    background: white;
+    padding: 30px; /* Meer padding voor een luchtiger gevoel */
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Diepere schaduw voor meer diepte */
+    width: 100%; /* Volledige breedte van het formulier */
+    max-width: 400px; /* Max breedte voor grotere schermen */
+}
+
+div {
+    margin-bottom: 20px; /* Ruimte tussen de invoervelden */
+}
+
+label {
+    margin-bottom: 5px;
+    display: block; /* Zorg ervoor dat labels boven de invoervelden staan */
+    color: #555; /* Lichtere tekstkleur voor labels */
+}
+
+input {
+    width: 100%; /* Volledige breedte van het formulier */
+    padding: 12px; /* Meer padding voor een betere gebruikerservaring */
+    border: 1px solid #ccc; /* Grijze rand */
+    border-radius: 4px; /* Ronde hoeken */
+    font-size: 16px; /* Grotere tekstgrootte */
+    box-sizing: border-box; /* Zorg ervoor dat padding en border worden meegerekend in de breedte */
+}
+
+button {
+    width: 100%; /* Volledige breedte van de knop */
+    padding: 12px; /* Meer padding voor een betere gebruikerservaring */
+    background-color: #007bff; /* Blauwe achtergrondkleur */
+    color: white; /* Witte tekstkleur */
+    border: none; /* Geen rand */
+    border-radius: 4px; /* Ronde hoeken */
+    font-size: 16px; /* Grotere tekstgrootte */
+    cursor: pointer; /* Handcursor bij hover */
+    transition: background-color 0.3s; /* Vervagingseffect bij hover */
+}
+
+button:hover {
+    background-color: #0056b3; /* Donkerdere blauwe kleur bij hover */
+}
+
+.error-message {
+    color: red; /* Rode kleur voor foutmeldingen */
+    margin-top: 10px; /* Ruimte boven de foutmelding */
+    text-align: center; /* Centraal uitlijnen */
+}
+
+.toggle-button {
+    margin-top: 15px; /* Ruimte boven de toggle-knop */
+    background: none; /* Geen achtergrondkleur */
+    border: none; /* Geen rand */
+    color: #007bff; /* Blauwe tekstkleur */
+    cursor: pointer; /* Handcursor bij hover */
+    text-decoration: underline; /* Onderstreepte tekst */
+    text-align: center; /* Centraal uitlijnen */
+}
